@@ -1,4 +1,3 @@
-![Intro Banner](./assets/Intro%20Banner.png)
 # Hey everyone <img src="./assets/wave.gif" height="24px" width="24px"></img> nice to see you
 
 - 🌱 #SaveSoil
